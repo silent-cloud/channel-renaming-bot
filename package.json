@@ -1,0 +1,13 @@
+{
+  "name": "channel-renaming-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for renaming channels in a discord server",
+  "main": "index.js",
+  "repository": "https://github.com/silent-cloud/channel-renaming-bot.git",
+  "author": "silent-cloud",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  }
+}
